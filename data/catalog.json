@@ -1,0 +1,278 @@
+{
+  "categories": [
+    {
+      "id": "tortas-tematicas",
+      "name": "Tortas temáticas",
+      "icon": "cake2",
+      "items": [
+        {
+          "id": "torta-tematica",
+          "title": "Torta temática personalizada",
+          "description": "Diseño a elección según temática, colores y cantidad de porciones. Consultá disponibilidad y presupuesto.",
+          "price": null,
+          "images": [ "assets/images/tematica-1.png" ],
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "torta-infantil",
+          "title": "Torta infantil personalizada",
+          "description": "Torta decorada con la temática que elijas. Ideal para cumpleaños infantiles.",
+          "price": null,
+          "images": [ "assets/images/tematica-2.png" ],
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "torta-personalizada",
+          "title": "Torta personalizada",
+          "description": "Diseñamos tu torta a medida según ocasión, estilo, colores y cantidad de porciones.",
+          "price": null,
+          "images": [ "assets/images/tematica-1.png" ],
+          "featured": false,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "tartas",
+      "name": "Tartas",
+      "icon": "pie-chart",
+      "items": [
+        {
+          "id": "tarta-ricota",
+          "title": "Tarta de Ricota",
+          "description": "Clásica tarta casera de ricota, suave y cremosa.",
+          "price": 8500,
+          "image": "",
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "tarta-frutilla",
+          "title": "Tarta de Frutilla",
+          "description": "Base de masa dulce, crema y frutillas frescas.",
+          "price": 9500,
+          "image": "",
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "tarta-manzana",
+          "title": "Tarta de Manzana",
+          "description": "Masa dulce con manzanas y un toque de canela.",
+          "price": 8500,
+          "image": "",
+          "featured": false,
+          "available": true
+        },
+        {
+          "id": "tarta-chocolate",
+          "title": "Tarta de Chocolate",
+          "description": "Base de masa dulce con relleno cremoso de chocolate.",
+          "price": 9500,
+          "image": "",
+          "featured": false,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "tortas-clasicas",
+      "name": "Tortas clásicas",
+      "icon": "cake",
+      "items": [
+        {
+          "id": "lemon-pie",
+          "title": "Lemon Pie",
+          "description": "Base crocante, crema de limón y merengue italiano.",
+          "price": 9000,
+          "images": [ "assets/images/lemon.png" ],
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "chocotorta",
+          "title": "Chocotorta",
+          "description": "Clásica combinación de galletitas de chocolate, dulce de leche y queso crema.",
+          "price": 9500,
+          "image": "",
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "carrot-cake",
+          "title": "Carrot Cake",
+          "description": "Bizcochuelo de zanahoria con especias y cobertura cremosa.",
+          "price": 9500,
+          "image": "",
+          "featured": false,
+          "available": true
+        },
+        {
+          "id": "red-velvet",
+          "title": "Red Velvet",
+          "description": "Bizcochuelo suave de cacao con frosting de queso crema.",
+          "price": 10500,
+          "images": [ "assets/images/redvelvet.png" ],
+          "featured": false,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "brownies",
+      "name": "Brownies",
+      "icon": "square",
+      "items": [
+        {
+          "id": "brownie-clasico",
+          "title": "Brownie Clásico",
+          "description": "Brownie húmedo de chocolate con centro bien chocolatoso.",
+          "price": 3500,
+          "image": "",
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "brownie-nueces",
+          "title": "Brownie con Nueces",
+          "description": "Brownie de chocolate con nueces crocantes.",
+          "price": 4000,
+          "image": "",
+          "featured": false,
+          "available": true
+        },
+        {
+          "id": "brownie-dulce-leche",
+          "title": "Brownie con Dulce de Leche",
+          "description": "Brownie de chocolate con dulce de leche y cobertura.",
+          "price": 4500,
+          "image": "",
+          "featured": true,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "muffins",
+      "name": "Muffins",
+      "icon": "cup-hot",
+      "items": [
+        {
+          "id": "muffin-chocolate",
+          "title": "Muffin de Chocolate",
+          "description": "Muffin húmedo de chocolate con chips.",
+          "price": 2500,
+          "image": "",
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "muffin-vainilla",
+          "title": "Muffin de Vainilla",
+          "description": "Muffin suave de vainilla con chips de chocolate.",
+          "price": 2200,
+          "image": "",
+          "featured": false,
+          "available": true
+        },
+        {
+          "id": "muffin-limon",
+          "title": "Muffin de Limón",
+          "description": "Muffin de limón con glaseado suave.",
+          "price": 2300,
+          "image": "",
+          "featured": false,
+          "available": true
+        },
+        {
+          "id": "muffin-arandanos",
+          "title": "Muffin de Arándanos",
+          "description": "Muffin casero con arándanos y crumble.",
+          "price": 2800,
+          "image": "",
+          "featured": false,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "cookies",
+      "name": "Cookies",
+      "icon": "cookie",
+      "items": [
+        {
+          "id": "cookie-chocolate",
+          "title": "Cookie de Chocolate",
+          "description": "Cookie artesanal de chocolate con chips.",
+          "price": 2200,
+          "image": "",
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "cookie-rellena",
+          "title": "Cookie Rellena",
+          "description": "Cookie artesanal rellena de dulce de leche.",
+          "price": 2800,
+          "image": "",
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "cookies-media-docena",
+          "title": "Media docena de Cookies",
+          "description": "6 cookies artesanales a elección.",
+          "price": 11000,
+          "image": "",
+          "featured": false,
+          "available": true
+        },
+        {
+          "id": "cookies-docena",
+          "title": "Docena de Cookies",
+          "description": "12 cookies artesanales a elección.",
+          "price": 20000,
+          "image": "",
+          "featured": false,
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "boxes",
+      "name": "Boxes y combos",
+      "icon": "gift",
+      "items": [
+        {
+          "id": "box-merienda",
+          "title": "Box Merienda",
+          "description": "Selección de productos dulces para compartir. Consultá las opciones disponibles.",
+          "price": null,
+          "images": "",
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "box-dulce",
+          "title": "Box Dulce",
+          "description": "Combinación de brownies, cookies, muffins y otras delicias.",
+          "price": 15000,
+          "image": "",
+          "featured": true,
+          "available": true
+        },
+        {
+          "id": "box-regalo",
+          "title": "Box Regalo",
+          "description": "Box personalizado para cumpleaños, aniversarios y ocasiones especiales.",
+          "price": null,
+          "images": "",
+          "featured": false,
+          "available": true
+        }
+      ]
+    }
+  ]
+}

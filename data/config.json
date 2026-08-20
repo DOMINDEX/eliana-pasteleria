@@ -1,0 +1,34 @@
+{
+  "businessName": "Eliana Pastelería",
+  "tagline": "Tortas temáticas, tartas, boxes y más!",
+  "logo": "assets/logo-placeholder.jpg",
+  "mode": "catalog",
+  "businessType": "pasteleria",
+  "currency": "ARS",
+  "whatsapp": "5491133956406",
+  "instagram": "https://instagram.com/eliana.pasteleria.artesanal",
+  "address": "José León Suárez",
+  "primaryColor": "#B86B77",
+  "secondaryColor": "#F3E1DE",
+  "backgroundColor": "#FCF7F2",
+  "surfaceColor": "#FFFFFF",
+  "textColor": "#382827",
+  "mutedColor": "#887170",
+  "fontFamily": "Manrope",
+  "heroImage": "assets/images/hero.svg",
+  "enableCart": true,
+  "enableWhatsAppOrders": true,
+  "enableTableService": false,
+  "tableNumber": null,
+  "ordering": {
+    "delivery": {
+      "enabled": true,
+      "requireAddress": true,
+      "requireBetweenStreets": true,
+      "shippingCost": null
+    },
+    "pickup": {
+      "enabled": true
+    }
+  }
+}
