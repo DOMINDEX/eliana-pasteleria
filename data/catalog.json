@@ -10,8 +10,11 @@
           "title": "Torta temática personalizada",
           "description": "Diseño a elección según temática, colores y cantidad de porciones. Consultá disponibilidad y presupuesto.",
           "price": null,
-          "images": [ "assets/images/tematica-1.png" ],
-          "featured": true,
+          "images": [
+            "assets/images/tematica1.png",
+            "assets/images/tematica2.png"
+          ],
+          "featured": false,
           "available": true
         },
         {
@@ -19,16 +22,22 @@
           "title": "Torta infantil personalizada",
           "description": "Torta decorada con la temática que elijas. Ideal para cumpleaños infantiles.",
           "price": null,
-          "images": [ "assets/images/tematica-2.png" ],
-          "featured": true,
+          "images": [
+            "assets/images/infantil1.png",
+            "assets/images/infantil2.png"
+          ],
+          "featured": false,
           "available": true
         },
         {
-          "id": "torta-personalizada",
-          "title": "Torta personalizada",
-          "description": "Diseñamos tu torta a medida según ocasión, estilo, colores y cantidad de porciones.",
+          "id": "torta-eventos",
+          "title": "Torta para evento especial personalizada",
+          "description": "Diseñamos tortas de boda, comunión, bautismo. Con variedad de tamaños y pisos.",
           "price": null,
-          "images": [ "assets/images/tematica-1.png" ],
+          "images": [
+            "assets/images/especial1.png",
+            "assets/images/especial2.png"
+          ],
           "featured": false,
           "available": true
         }
@@ -42,36 +51,54 @@
         {
           "id": "tarta-ricota",
           "title": "Tarta de Ricota",
-          "description": "Clásica tarta casera de ricota, suave y cremosa.",
+          "description": "Clásica tarta de ricota, suave y cremosa.",
           "price": 8500,
-          "image": "",
-          "featured": true,
+          "image": "assets/images/ricota.png",
+          "featured": false,
           "available": true
         },
         {
           "id": "tarta-frutilla",
           "title": "Tarta de Frutilla",
-          "description": "Base de masa dulce, crema y frutillas frescas.",
+          "description": "Base de masa dulce, crema y frutillas frescas cubierta con gelatina.",
           "price": 9500,
-          "image": "",
-          "featured": true,
+          "image": "assets/images/frutilla.png",
+          "featured": false,
           "available": true
         },
         {
           "id": "tarta-manzana",
           "title": "Tarta de Manzana",
-          "description": "Masa dulce con manzanas y un toque de canela.",
+          "description": "Masa dulce con manzanas y canela.",
           "price": 8500,
           "image": "",
           "featured": false,
           "available": true
         },
         {
-          "id": "tarta-chocolate",
-          "title": "Tarta de Chocolate",
-          "description": "Base de masa dulce con relleno cremoso de chocolate.",
+          "id": "tarta-havanet",
+          "title": "Tarta Havanet",
+          "description": "Base de masa dulce con relleno de dulce de leche y cobertura de chocolate.",
           "price": 9500,
           "image": "",
+          "featured": false,
+          "available": true
+        },
+        {
+          "id": "tarta-coco",
+          "title": "Tarta de Coco y DDL",
+          "description": "Base de masa dulce con relleno de dulce de leche y cobertura de coco.",
+          "price": 9500,
+          "image": "assets/images/coco.png",
+          "featured": false,
+          "available": true
+        },
+        {
+          "id": "pastafrola",
+          "title": "Pastafrola",
+          "description": "Un clásico, de membrillo o de batata.",
+          "price": 9500,
+          "image": "assets/images/pastafrola.png",
           "featured": false,
           "available": true
         }
@@ -88,7 +115,7 @@
           "description": "Base crocante, crema de limón y merengue italiano.",
           "price": 9000,
           "images": [ "assets/images/lemon.png" ],
-          "featured": true,
+          "featured": false,
           "available": true
         },
         {
@@ -96,8 +123,8 @@
           "title": "Chocotorta",
           "description": "Clásica combinación de galletitas de chocolate, dulce de leche y queso crema.",
           "price": 9500,
-          "image": "",
-          "featured": true,
+          "image": "assets/images/chocotorta.png",
+          "featured": false,
           "available": true
         },
         {
@@ -117,6 +144,24 @@
           "images": [ "assets/images/redvelvet.png" ],
           "featured": false,
           "available": true
+        },
+        {
+          "id": "torta-brownie",
+          "title": "Torta Brownie",
+          "description": "Base de brownie cubierta con dulce de leche y merengue italiano.",
+          "price": 10500,
+          "images": [ "assets/images/tortabrownie.png" ],
+          "featured": false,
+          "available": true
+        },
+        {
+          "id": "torta-choco",
+          "title": "Devil´s Cake",
+          "description": "Textura húmeda, esponjosa, con sabor profundo a cacao.",
+          "price": 10500,
+          "images": [ "assets/images/devil.png" ],
+          "featured": false,
+          "available": true
         }
       ]
     },
@@ -130,8 +175,8 @@
           "title": "Brownie Clásico",
           "description": "Brownie húmedo de chocolate con centro bien chocolatoso.",
           "price": 3500,
-          "image": "",
-          "featured": true,
+          "image": "assets/images/brownie.png",
+          "featured": false,
           "available": true
         },
         {
@@ -139,17 +184,17 @@
           "title": "Brownie con Nueces",
           "description": "Brownie de chocolate con nueces crocantes.",
           "price": 4000,
-          "image": "",
+          "image": "assets/images/brownie.png",
           "featured": false,
           "available": true
         },
         {
-          "id": "brownie-dulce-leche",
-          "title": "Brownie con Dulce de Leche",
-          "description": "Brownie de chocolate con dulce de leche y cobertura.",
+          "id": "brownie-blanco",
+          "title": "Brownie de chocolate blanco",
+          "description": "El clasico brownie, pero con un toque diferente.",
           "price": 4500,
-          "image": "",
-          "featured": true,
+          "image": "assets/images/brownieblanco.png",
+          "featured": false,
           "available": true
         }
       ]
@@ -160,38 +205,20 @@
       "icon": "cup-hot",
       "items": [
         {
-          "id": "muffin-chocolate",
-          "title": "Muffin de Chocolate",
-          "description": "Muffin húmedo de chocolate con chips.",
-          "price": 2500,
-          "image": "",
-          "featured": true,
-          "available": true
-        },
-        {
-          "id": "muffin-vainilla",
-          "title": "Muffin de Vainilla",
-          "description": "Muffin suave de vainilla con chips de chocolate.",
-          "price": 2200,
-          "image": "",
+          "id": "docena-muffins",
+          "title": "Muffins x12",
+          "description": "Docena de muffins húmedos con sabores a eleccion.",
+          "price": 15000,
+          "image": "assets/images/muffin.png",
           "featured": false,
           "available": true
         },
         {
-          "id": "muffin-limon",
-          "title": "Muffin de Limón",
-          "description": "Muffin de limón con glaseado suave.",
-          "price": 2300,
-          "image": "",
-          "featured": false,
-          "available": true
-        },
-        {
-          "id": "muffin-arandanos",
-          "title": "Muffin de Arándanos",
-          "description": "Muffin casero con arándanos y crumble.",
-          "price": 2800,
-          "image": "",
+          "id": "media-muffins",
+          "title": "Muffins x6",
+          "description": "Media docena de muffins húmedos con sabores a eleccion.",
+          "price": 8000,
+          "image": "assets/images/muffin.png",
           "featured": false,
           "available": true
         }
@@ -203,27 +230,9 @@
       "icon": "cookie",
       "items": [
         {
-          "id": "cookie-chocolate",
-          "title": "Cookie de Chocolate",
-          "description": "Cookie artesanal de chocolate con chips.",
-          "price": 2200,
-          "image": "",
-          "featured": true,
-          "available": true
-        },
-        {
-          "id": "cookie-rellena",
-          "title": "Cookie Rellena",
-          "description": "Cookie artesanal rellena de dulce de leche.",
-          "price": 2800,
-          "image": "",
-          "featured": true,
-          "available": true
-        },
-        {
           "id": "cookies-media-docena",
-          "title": "Media docena de Cookies",
-          "description": "6 cookies artesanales a elección.",
+          "title": "Cookies x6",
+          "description": "Media docena de cookies artesanales a elección.",
           "price": 11000,
           "image": "",
           "featured": false,
@@ -231,8 +240,8 @@
         },
         {
           "id": "cookies-docena",
-          "title": "Docena de Cookies",
-          "description": "12 cookies artesanales a elección.",
+          "title": "Cookies x12",
+          "description": "Docena de cookies artesanales a elección.",
           "price": 20000,
           "image": "",
           "featured": false,
@@ -251,7 +260,7 @@
           "description": "Selección de productos dulces para compartir. Consultá las opciones disponibles.",
           "price": null,
           "images": "",
-          "featured": true,
+          "featured": false,
           "available": true
         },
         {
@@ -260,7 +269,7 @@
           "description": "Combinación de brownies, cookies, muffins y otras delicias.",
           "price": 15000,
           "image": "",
-          "featured": true,
+          "featured": false,
           "available": true
         },
         {
